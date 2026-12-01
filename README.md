@@ -1,0 +1,1 @@
+# chess-overlay-ai-1.8.0
